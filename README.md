@@ -4,7 +4,7 @@ Um aplicativo Android pessoal para acompanhar finanças por mês, organizar tare
 
 ## Funcionalidades
 
-- **Financeiro:** recebimentos, saldo da conta, cofrinhos, FIIs, cartões, balanço, gráficos, metas com prazo opcional e campos monetários em reais. Para informar R$ 19,89, digite `1989`.
+- **Financeiro:** recebimentos, saldo da conta, cofrinhos, FIIs, cartões, balanço, gráficos, metas com prazo opcional e campos monetários em reais.
 - **Meu Dia:** checklist, tarefas recorrentes, lembretes opcionais, edição de ocorrências e calendário de histórico.
 - **Livros:** nome, autor, ano, estrelas, capa opcional e diário de leitura.
 - **Personalização:** nome da pessoa e do espaço, tema claro ou escuro e cor principal.
