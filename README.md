@@ -61,4 +61,3 @@ node test-money-input.cjs
 - Os dados e backups não são criptografados pelo aplicativo. Não publique arquivos exportados nem dados reais no repositório.
 - A restauração substitui os dados locais após confirmação; não há mesclagem automática.
 - Ainda não há licença de código definida neste pacote. Escolha uma licença antes de aceitar contribuições ou permitir usos específicos.
-

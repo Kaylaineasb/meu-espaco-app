@@ -1,0 +1,15 @@
+.gradle/
+build/
+**/build/
+local.properties
+.idea/
+*.iml
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.apk
+*.aab
+key.properties
+*.backup.json
+meu-espaco-backup-*.json

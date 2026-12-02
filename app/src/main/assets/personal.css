@@ -1,0 +1,18 @@
+:root{--primary:#7054d0;--primary-dark:#5640b8;--surface:#fff;--canvas:#f6f5fb;--ink:#28243d;--muted:#79758c;--field:#f2f0f8;--soft:#eeeafa;--divider:#f2f0f7}
+body{background:var(--canvas);color:var(--ink)}
+button{background:var(--primary)}
+.card,.choice{background:var(--surface);color:var(--ink)}
+.choice small,small,.muted,label{color:var(--muted)}
+input:not([type=checkbox]),select,textarea{background:var(--field);color:var(--ink)}
+input[type=checkbox]{accent-color:var(--primary)}
+.hero{background:linear-gradient(125deg,var(--primary-dark),var(--primary));color:white}
+button.alt,.days button,.verse{background:var(--soft);color:var(--primary)}
+button.link{color:var(--primary)}
+.back,.days button.on{background:var(--primary);color:white}
+.row{border-color:var(--divider)}
+body.dark{--surface:#282438;--canvas:#181622;--ink:#f3efff;--muted:#bcb4ca;--field:#383347;--soft:#39314f;--divider:#433c51;color-scheme:dark}
+body.dark .choice,body.dark .card{color:var(--ink)}
+body.dark .verse{color:var(--ink)}
+body.dark .days button{color:#ded6f4}
+body.dark .days button.on{color:white}
+body.dark .back{color:white}

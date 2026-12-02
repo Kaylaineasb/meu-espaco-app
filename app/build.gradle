@@ -1,0 +1,21 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'br.com.meuespaco'
+    compileSdk 35
+
+    defaultConfig {
+        applicationId 'br.com.meuespaco'
+        minSdk 26
+        targetSdk 28
+        versionCode 13
+        versionName '0.13'
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+}
